@@ -1,6 +1,7 @@
 # 🎲 Lucky Number Game
+https://gitwithavni.github.io/Lucky-number-game/
 
-A simple and interactive Lucky Number Game built using **HTML, CSS and JavaScript**.
+A simple and interactive Lucky Number Game built using **HTML and JavaScript**.
 
 ## ✨ Features
 - Generates a random number.
